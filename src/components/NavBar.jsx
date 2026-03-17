@@ -9,7 +9,7 @@ const NavBar = () => {
         <ul>
           {NAV_LINKS.map(({ label }) => (
             <li key={label}>
-              <a href={label}>{label}</a>
+              <a>{label}</a>
             </li>
           ))}
         </ul>
