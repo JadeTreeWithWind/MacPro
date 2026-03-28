@@ -7,6 +7,17 @@ import { useGSAP } from "@gsap/react";
 
 const ANIMATION_DURATION = 1;
 const OFFSET_DISTANCE = 5;
+const SCALE_LARGE_DESKTOP = 0.08;
+const SCALE_LARGE_MOBILE = 0.05;
+
+const PRESENTATION_CONTROLS_CONFIG = {
+  snap: true,
+  speed: 0.8,
+  zoom: 1,
+  polar: [-Math.PI / 2, Math.PI / 2],
+  azimuth: [-Infinity, Infinity],
+  config: { mass: 1, tension: 10, friction: 10 },
+};
 
 const fadeMeshes = (group, opacity) => {
   if (!group) return;
@@ -26,9 +37,6 @@ const moveGroup = (group, x) => {
 };
 
 const ModelSwitcher = ({ scale, isMobile }) => {
-  const SCALE_LARGE_DESKTOP = 0.08;
-  const SCALE_LARGE_MOBILE = 0.05;
-
   const smallMacbookRef = useRef();
   const largeMacbookRef = useRef();
 
@@ -43,24 +51,15 @@ const ModelSwitcher = ({ scale, isMobile }) => {
     fadeMeshes(largeMacbookRef.current, showLargeMacbook ? 1 : 0);
   }, [scale]);
 
-  const controlsConfig = {
-    snap: true,
-    speed: 0.8,
-    zoom: 1,
-    polar: [-Math.PI / 2, Math.PI / 2],
-    azimuth: [-Infinity, Infinity],
-    config: { mass: 1, tension: 10, friction: 10 },
-  };
-
   return (
     <>
-      <PresentationControls {...controlsConfig}>
+      <PresentationControls {...PRESENTATION_CONTROLS_CONFIG}>
         <group ref={largeMacbookRef}>
           <MacbookModel16 scale={isMobile ? 0.05 : 0.08} />
         </group>
       </PresentationControls>
 
-      <PresentationControls {...controlsConfig}>
+      <PresentationControls {...PRESENTATION_CONTROLS_CONFIG}>
         <group ref={smallMacbookRef}>
           <MacbookModel14 scale={isMobile ? 0.03 : 0.06} />
         </group>

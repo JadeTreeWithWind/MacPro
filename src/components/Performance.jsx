@@ -72,12 +72,12 @@ const Performance = () => {
       <h2>飛速玩轉你的 App</h2>
 
       <div className="wrapper">
-        {PERFORMANCE_IMAGES.map((item, index) => (
+        {PERFORMANCE_IMAGES.map((item) => (
           <img
-            key={index}
+            key={item.id}
             src={item.src}
             className={item.id}
-            alt={item.alt || `Performance Image #${index + 1}`}
+            alt={item.alt}
           />
         ))}
       </div>

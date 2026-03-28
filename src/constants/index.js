@@ -1,13 +1,13 @@
-const NAV_LINKS = [
-  { label: "商店" },
-  { label: "Mac" },
-  { label: "iPhone" },
-  { label: "Watch" },
-  { label: "Vision" },
-  { label: "支援" },
+export const NAV_LINKS = [
+  { label: "商店", href: "#" },
+  { label: "Mac", href: "#" },
+  { label: "iPhone", href: "#" },
+  { label: "Watch", href: "#" },
+  { label: "Vision", href: "#" },
+  { label: "支援", href: "#" },
 ];
 
-const NO_CHANGE_PARTS = [
+export const NO_CHANGE_PARTS = [
   "Object_84",
   "Object_37",
   "Object_34",
@@ -27,17 +27,17 @@ const NO_CHANGE_PARTS = [
   "Object_127",
 ];
 
-const PERFORMANCE_IMAGES = [
-  { id: "p1", src: "/performance1.png" },
-  { id: "p2", src: "/performance2.png" },
-  { id: "p3", src: "/performance3.png" },
-  { id: "p4", src: "/performance4.png" },
-  { id: "p5", src: "/performance5.jpg" },
-  { id: "p6", src: "/performance6.png" },
-  { id: "p7", src: "/performance7.png" },
+export const PERFORMANCE_IMAGES = [
+  { id: "p1", src: "/performance1.png", alt: "Microsoft 365 Copilot on macOS" },
+  { id: "p2", src: "/performance2.png", alt: "Adobe Creative Cloud on macOS" },
+  { id: "p3", src: "/performance3.png", alt: "Google Workspace on macOS" },
+  { id: "p4", src: "/performance4.png", alt: "App performance on Apple Silicon" },
+  { id: "p5", src: "/performance5.jpg", alt: "macOS app ecosystem" },
+  { id: "p6", src: "/performance6.png", alt: "High performance app on macOS" },
+  { id: "p7", src: "/performance7.png", alt: "Optimized app running on macOS" },
 ];
 
-const PERFORMANCE_IMG_POSITIONS = [
+export const PERFORMANCE_IMG_POSITIONS = [
   {
     id: "p1",
     left: 5,
@@ -75,7 +75,7 @@ const PERFORMANCE_IMG_POSITIONS = [
   },
 ];
 
-const FEATURES = [
+export const FEATURES = [
   {
     id: 1,
     icon: "/feature-icon1.svg",
@@ -115,7 +115,7 @@ const FEATURES = [
   },
 ];
 
-const FEATURE_SEQUENCE = [
+export const FEATURE_SEQUENCE = [
   { videoPath: "/videos/feature-1.webm", boxClass: ".box1", delay: 1 },
   { videoPath: "/videos/feature-2.webm", boxClass: ".box2", delay: 0 },
   { videoPath: "/videos/feature-3.webm", boxClass: ".box3", delay: 0 },
@@ -123,23 +123,13 @@ const FEATURE_SEQUENCE = [
   { videoPath: "/videos/feature-5.webm", boxClass: ".box5", delay: 0 },
 ];
 
-const FOOTER_LINKS = [
+export const FOOTER_LINKS = [
   { label: "隱私政策", link: "#" },
   { label: "使用條款", link: "#" },
   { label: "銷售政策", link: "#" },
   { label: "法律", link: "#" },
   { label: "網站地圖", link: "#" },
 ];
-
-export {
-  FEATURES,
-  FEATURE_SEQUENCE,
-  FOOTER_LINKS,
-  NAV_LINKS,
-  NO_CHANGE_PARTS,
-  PERFORMANCE_IMAGES,
-  PERFORMANCE_IMG_POSITIONS,
-};
 
 export const MACBOOK_COLORS = {
   SILVER: "#d4d4d4",
