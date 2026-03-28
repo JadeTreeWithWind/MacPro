@@ -3,21 +3,25 @@
 @font-face {
   font-family: "Regular";
   src: url("/fonts/regular.otf");
+  font-display: swap;
 }
 
 @font-face {
   font-family: "Medium";
   src: url("/fonts/medium.otf");
+  font-display: swap;
 }
 
 @font-face {
   font-family: "SemiBold";
   src: url("/fonts/semibold.otf");
+  font-display: swap;
 }
 
 @font-face {
   font-family: "Bold";
   src: url("/fonts/bold.otf");
+  font-display: swap;
 }
 
 * {
@@ -46,13 +50,13 @@
 }
 
 html {
-  width: 100vw;
+  width: 100%;
   overflow-x: hidden;
   scroll-behavior: smooth;
 }
 
 body {
-  width: 100vw;
+  width: 100%;
   overflow-x: hidden;
   background-color: #000;
   color: var(--color-dark-100);

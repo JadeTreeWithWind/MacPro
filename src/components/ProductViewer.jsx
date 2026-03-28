@@ -37,7 +37,7 @@ const ProductViewer = () => {
         <p className="info">
           Macbook Pro
           <span>{scale === SCREEN_SIZES.SIZE_14 ? " 14吋 " : " 16吋 "}</span>
-          <span>{color === "#adb5db" ? "銀色" : "太空黑"}</span>
+          <span>{color === MACBOOK_COLORS.SILVER ? "銀色" : "太空黑"}</span>
         </p>
         <div className="flex-center mt-5 gap-5">
           <div className="color-control">

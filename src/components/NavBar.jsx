@@ -7,19 +7,19 @@ const NavBar = () => {
         <img src="/logo.svg" alt="Apple Logo" />
 
         <ul>
-          {NAV_LINKS.map(({ label }) => (
+          {NAV_LINKS.map(({ label, href }) => (
             <li key={label}>
-              <a>{label}</a>
+              <a href={href}>{label}</a>
             </li>
           ))}
         </ul>
 
         <div className="flex-center gap-3">
-          <button>
-            <img src="/search.svg" alt="搜尋" />
+          <button type="button" aria-label="搜尋">
+            <img src="/search.svg" alt="" aria-hidden="true" />
           </button>
-          <button>
-            <img src="/cart.svg" alt="購物車" />
+          <button type="button" aria-label="購物車">
+            <img src="/cart.svg" alt="" aria-hidden="true" />
           </button>
         </div>
       </nav>
